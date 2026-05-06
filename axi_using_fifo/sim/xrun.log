@@ -1,0 +1,175 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Apr 15, 2026 at 17:21:21 IST
+xrun
+	axi4_cdc_bridge.v
+	axi_pmu.v
+	fifomem.v
+	fifo_top.v
+	rptr_empty.v
+	sync_r2w.v
+	sync_w2r.v
+	tb_axi4_cdc_bridge.v
+	wptr_full.v
+	-timescale 1ns/1ps
+	-access +rwc
+	-gui
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xmvlog: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xmvlog: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+file: axi4_cdc_bridge.v
+	module worklib.axi4_cdc_bridge:v
+		errors: 0, warnings: 0
+file: axi_pmu.v
+	module worklib.axi_pmu:v
+		errors: 0, warnings: 0
+file: fifomem.v
+	module worklib.fifomem:v
+		errors: 0, warnings: 0
+file: fifo_top.v
+	module worklib.fifo_top:v
+		errors: 0, warnings: 0
+file: rptr_empty.v
+	module worklib.rptr_empty:v
+		errors: 0, warnings: 0
+file: sync_r2w.v
+	module worklib.sync_r2w:v
+		errors: 0, warnings: 0
+file: sync_w2r.v
+	module worklib.sync_w2r:v
+		errors: 0, warnings: 0
+file: tb_axi4_cdc_bridge.v
+	module worklib.tb_axi4_cdc_bridge:v
+		errors: 0, warnings: 0
+file: wptr_full.v
+	module worklib.wptr_full:v
+		errors: 0, warnings: 0
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 2
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xrun: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xmelab: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xmelab: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_axi4_cdc_bridge
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xmvlog_cg: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xmvlog_cg: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+		worklib.axi_pmu:v <0x7fe950a9>
+			streams:   4, words:  1189
+		worklib.rptr_empty:v <0x556db5ec>
+			streams:   7, words:  2044
+		worklib.wptr_full:v <0x2de17d95>
+			streams:   7, words:  2063
+		worklib.sync_w2r:v <0x257e9b5e>
+			streams:   3, words:   859
+		worklib.sync_r2w:v <0x5691152e>
+			streams:   3, words:   859
+		worklib.fifomem:v <0x247d7803>
+			streams:   3, words:  1008
+		worklib.fifo_top:v <0x64a93826>
+			streams:   1, words:   148
+		worklib.axi4_cdc_bridge:v <0x3dabbf6b>
+			streams:   4, words:   604
+		worklib.tb_axi4_cdc_bridge:v <0x54c02a18>
+			streams:  32, words: 30571
+	Building instance specific data structures.
+        .m_axi_rdata(m_axi_rdata), .m_axi_rresp(m_axi_rresp), .m_axi_rvalid(m_axi_rvalid), .m_axi_rready(m_axi_rready)
+                                                                                                                    |
+xmelab: *W,CSINFI (./tb_axi4_cdc_bridge.v,69|116): implicit wire has no fanin (tb_axi4_cdc_bridge.m_axi_rready).
+        .m_axi_bresp(m_axi_bresp), .m_axi_bvalid(m_axi_bvalid), .m_axi_bready(m_axi_bready),
+                                                                                         |
+xmelab: *W,CSINFI (./tb_axi4_cdc_bridge.v,63|89): implicit wire has no fanin (tb_axi4_cdc_bridge.m_axi_bready).
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                15       9
+		Registers:              46      35
+		Scalar wires:          109       -
+		Vectored wires:         30       -
+		Always blocks:          14       9
+		Initial blocks:          1       1
+		Cont. assignments:      18      13
+		Pseudo assignments:     27      26
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_axi4_cdc_bridge:v
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xmsim: *W,DLCPTH (/home/vlsilab/cds.lib,3): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+DEFINE narsingam_180 /home/vlsilab/narsingam_180
+|
+xmsim: *W,DLCPTH (/home/vlsilab/cds.lib,4): cds.lib Invalid path '/home/vlsilab/narsingam_180' (cds.lib command ignored).
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_axi4_cdc_bridge.m_axi_aclk tb_axi4_cdc_bridge.m_axi_araddr tb_axi4_cdc_bridge.m_axi_aresetn tb_axi4_cdc_bridge.m_axi_arready tb_axi4_cdc_bridge.m_axi_arvalid tb_axi4_cdc_bridge.m_axi_awaddr tb_axi4_cdc_bridge.m_axi_awready tb_axi4_cdc_bridge.m_axi_awvalid tb_axi4_cdc_bridge.m_axi_bready tb_axi4_cdc_bridge.m_axi_bresp tb_axi4_cdc_bridge.m_axi_bvalid tb_axi4_cdc_bridge.m_axi_rdata tb_axi4_cdc_bridge.m_axi_rready tb_axi4_cdc_bridge.m_axi_rresp tb_axi4_cdc_bridge.m_axi_rvalid tb_axi4_cdc_bridge.m_axi_wdata tb_axi4_cdc_bridge.m_axi_wready tb_axi4_cdc_bridge.m_axi_wvalid tb_axi4_cdc_bridge.pmu_addr tb_axi4_cdc_bridge.pmu_data tb_axi4_cdc_bridge.s_axi_aclk tb_axi4_cdc_bridge.s_axi_araddr tb_axi4_cdc_bridge.s_axi_aresetn tb_axi4_cdc_bridge.s_axi_arready tb_axi4_cdc_bridge.s_axi_arvalid tb_axi4_cdc_bridge.s_axi_awaddr tb_axi4_cdc_bridge.s_axi_awready tb_axi4_cdc_bridge.s_axi_awvalid tb_axi4_cdc_bridge.s_axi_bready tb_axi4_cdc_bridge.s_axi_bresp tb_axi4_cdc_bridge.s_axi_bvalid tb_axi4_cdc_bridge.s_axi_rdata tb_axi4_cdc_bridge.s_axi_rready tb_axi4_cdc_bridge.s_axi_rresp tb_axi4_cdc_bridge.s_axi_rvalid tb_axi4_cdc_bridge.s_axi_wdata tb_axi4_cdc_bridge.s_axi_wready tb_axi4_cdc_bridge.s_axi_wvalid
+Created probe 1
+xcelium> run
+----------------------------------
+Stall Count: 10 cycles
+Throughput: 19 packets
+----------------------------------
+Simulation stopped via $stop(1) at time 1630 NS + 0
+xcelium> ^C
+xcelium> exit
+...Regained control from SimVision
+-------------------------------------
+TOOL:	xrun(64)	22.09-s003: Exiting on Apr 15, 2026 at 17:32:05 IST  (total: 00:10:44)

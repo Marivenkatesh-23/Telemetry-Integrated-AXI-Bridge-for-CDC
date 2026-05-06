@@ -1,0 +1,18 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+axi4_cdc_bridge.v
+axi_pmu.v
+fifomem.v
+fifo_top.v
+rptr_empty.v
+sync_r2w.v
+sync_w2r.v
+tb_axi4_cdc_bridge.v
+wptr_full.v
+-timescale
+1ns/1ps
+-access
++rwc
+-gui
